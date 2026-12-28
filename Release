@@ -1,0 +1,11 @@
+Origin: 67
+Label: 67源
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm
+Components: main
+Description: 67源
+MD5Sum:
+ f862466fa33bd1bf6decb11d32e8c1e1 3761230 Packages
+ ca8ecb16effa0fa94101e781be27c446 1071782 Packages.gz
